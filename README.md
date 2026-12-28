@@ -56,7 +56,7 @@ The page needs to be served over HTTP (ES modules don't load from `file://`). A 
 * **Profile handles / URLs:** `PROFILES` in `js/profile-sources.mjs` (and the matching card links in `index.html`).
 * **Projects:** the `PROJECTS` array at the top of `script.js`.
 * **Experience & open source:** the timeline in `index.html` (`#experience`).
-* **Resume, email and socials:** links in `index.html` (nav, hero, contact, footer).
+* **Resume, email and socials:** links in `index.html` (nav, hero, contact, footer). The resume is `Sumit_Chauhan_Resume.pdf`; replace that file to update it everywhere.
 * **Backdrop footage:** the ridge clip is the default. Add `?bg=rainforest` to the URL to compare it with a calmer rainforest-canopy alternative (`media/background_video_rainforest*.mp4`: 1080p, dehazed, true half-speed slow motion; footage: [Aerial View of Misty Vietnamese Jungle](https://www.pexels.com/video/aerial-view-of-misty-vietnamese-jungle-in-4k-30575008/), Pexels free license). Further alternates go in `ALT_BACKDROPS` in `script.js` plus a matching poster rule in `style.css`.
 
 ---
